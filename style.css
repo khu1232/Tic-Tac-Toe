@@ -1,0 +1,80 @@
+body{
+    font-family: 'Poppins' , sans-serif;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    background: #f4f4f4;
+    height: 100vh;
+    margin: 0;padding: 0;
+    display: flex;
+}
+
+.gamePart{
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    width: 52vw;
+    height: auto;
+    box-shadow: 9px 4px 12px rgba(207, 164, 164, 0.1);
+}
+h1{
+    color: #333;
+    margin-bottom: 15px;
+    font-weight: 500;
+    font-size: 24px;
+}
+
+.component{
+    display: grid;
+    gap: 5px;
+    justify-content: center;
+    margin: 15px auto;
+    grid-template-columns: repeat(3,80px);
+    grid-template-rows: repeat(3,80px);
+
+}
+
+.cell{
+    background: #fafafa;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    font-size: 28px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background 0.2s ease-in-out;
+    width: 80px;
+    height: 80px;
+}
+
+.cell:hover{
+    background: #f0f0f0;
+}
+
+.cell.X{
+    color: #2d7dd2;
+}
+.cell.O{
+    color: #d92d2d;
+}
+.currStatus{
+    font-size: 18px;
+    color: #555;
+    margin: 12px 0;
+}
+.restart{
+    border: none;
+    border-radius: 6px;
+    color: #333;
+    padding: 8px 18px;
+    font-size: 16px;
+    font-weight:500;
+    cursor: pointer;
+    background: #e0e0e0;
+    transition: background 0.2s ease-in-out;
+}
+.restart:hover{
+    background: #d6d6d6;
+}
